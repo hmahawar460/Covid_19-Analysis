@@ -19,32 +19,32 @@ Analyze COVID-19 cases across countries, demographics, and time
 Present insights through clear visualizations and KPIs.
 
 🛠️ Tech Stack
-Technology	Purpose
-R Studio	Data Cleaning & Preprocessing
-MySQL	Data Storage & SQL Analysis
-Power BI	Dashboard & Data Visualization
-CSV Dataset	Source Data.
+Technology:	Purpose.
+R Studio:	Data Cleaning & Preprocessing.
+MySQL:	Data Storage & SQL Analysis.
+Power BI:	Dashboard & Data Visualization.
+CSV Dataset:Source Data.
 
 📂 Project Workflow :
-Raw COVID-19 Dataset (CSV)
+Raw COVID-19 Dataset (CSV).
             │
             ▼
-     Data Cleaning in R
+     Data Cleaning in R.
             │
             ▼
- Feature Engineering & Validation
+ Feature Engineering & Validation.
             │
             ▼
- Export Clean Dataset
+ Export Clean Dataset.
             │
             ▼
-      Import into MySQL
+      Import into MySQL.
             │
             ▼
-      SQL Business Analysis
+      SQL Business Analysis.
             │
             ▼
-      Import into Power BI
+      Import into Power BI.
             │
             ▼
- Interactive Dashboard & Insights
+ Interactive Dashboard & Insights.
