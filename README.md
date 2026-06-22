@@ -16,14 +16,16 @@ Store cleaned data in MySQL
 Write SQL queries to extract meaningful insights
 Build an interactive dashboard in Power BI
 Analyze COVID-19 cases across countries, demographics, and time
-Present insights through clear visualizations and KPIs
+Present insights through clear visualizations and KPIs.
+
 🛠️ Tech Stack
 Technology	Purpose
 R Studio	Data Cleaning & Preprocessing
 MySQL	Data Storage & SQL Analysis
 Power BI	Dashboard & Data Visualization
-CSV Dataset	Source Data
-📂 Project Workflow
+CSV Dataset	Source Data.
+
+📂 Project Workflow :
 Raw COVID-19 Dataset (CSV)
             │
             ▼
